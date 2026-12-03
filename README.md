@@ -4,12 +4,12 @@
 
 I build AI products that go live: multilingual voice agents, LLM and RAG apps, and the full-stack platforms behind them.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-joymenr.github.io-0A5AE0?style=for-the-badge)](https://joymenr.github.io)
+[![Portfolio](https://img.shields.io/badge/Portfolio-joymenr.github.io-0A5AE0?style=for-the-badge)](https://joymenr.github.io/?utm_source=github&utm_medium=profile)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-joymen--rebello-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/joymen-rebello/)
 [![Résumé](https://img.shields.io/badge/R%C3%A9sum%C3%A9-PDF-F2A900?style=for-the-badge)](https://joymenr.github.io/Joymen_Rebello_Resume.pdf)
 [![Email](https://img.shields.io/badge/Email-rjoymen%40gmail.com-555555?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rjoymen@gmail.com)
 
-> 💻 My portfolio is a little Windows XP-style desktop. Boot it up at **[joymenr.github.io](https://joymenr.github.io)**.
+> 💻 My portfolio is a little Windows XP-style desktop. Boot it up at **[joymenr.github.io](https://joymenr.github.io/?utm_source=github&utm_medium=profile)**.
 
 ## 🚀 What I build at work
 
